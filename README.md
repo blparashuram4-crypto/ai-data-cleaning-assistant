@@ -54,3 +54,6 @@ Future Improvements
 - Data quality scoring and recommendations.
 - PDF report generation.
 - [View Project](https://github.com/blparashuram4-crypto/ai-data-cleaning-assistant)
+## Project Demo
+
+[Watch Project Demo](./ScreenRecording_12-08-2026%2010-33-41_1.mp4)
