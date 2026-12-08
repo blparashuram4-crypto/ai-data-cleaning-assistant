@@ -57,3 +57,6 @@ Future Improvements
 ## Project Demo
 
 [Watch Project Demo](./ScreenRecording_12-08-2026%2010-33-41_1.mp4)
+## Application Screenshot
+
+![Data Cleaning App](project-screenshot.png)
