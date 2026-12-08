@@ -47,3 +47,10 @@ Future Improvements
 * Advanced outlier detection
 * Support for Excel files
 * More flexible data validation
+### 5. Smart Data Cleaning & Quality Analyzer
+- Python, Pandas, Gradio, ReportLab
+- Automated CSV data cleaning.
+- Missing value and duplicate detection.
+- Data quality scoring and recommendations.
+- PDF report generation.
+- [View Project](https://github.com/blparashuram4-crypto/ai-data-cleaning-assistant)
