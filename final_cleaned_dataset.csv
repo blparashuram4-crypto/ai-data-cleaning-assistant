@@ -1,0 +1,9 @@
+Customer_ID,Name,Age,City,Purchase
+101,Arun,22.0,Mysore,2500.0
+102,Priya,25.0,Bengaluru,1500.0
+103,Ravi,25.0,Bengaluru,800.0
+104,Sneha,28.0,Unknown,3500.0
+105,Kiran,24.0,Hubli,1800.0
+102,Priya,25.0,Mysoru,1500.0
+107,Meena,25.0,Pune,2000.0
+108,Rahul,30.0,Pune,1800.0
